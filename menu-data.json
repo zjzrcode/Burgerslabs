@@ -148,18 +148,6 @@
       ]
     },
     {
-      "name": "Opcionales",
-      "items": [
-        {
-          "id": "pan-de-salvado",
-          "name": "Pan de Salvado",
-          "description": "Opcional",
-          "price": null,
-          "image": "assets/pan-de-salvado.png"
-        }
-      ]
-    },
-    {
       "name": "Salsas",
       "items": [
         {

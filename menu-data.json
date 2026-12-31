@@ -29,7 +29,7 @@
           "name": "Doble Hélice",
           "description": "Doble medallón smash (80 gr), doble queso cheddar, cebolla caramelizada, doble bacon, huevo frito y salsa quántica.",
           "price": 16620,
-          "image": "assets/doble-helice.png"
+          "image": "assets/doble-helice.webp"
         },
         {
           "id": "lab-special",

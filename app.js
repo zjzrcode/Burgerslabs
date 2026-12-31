@@ -3,7 +3,7 @@ const paymentDetails = { alias: "rey.ju50", holder: "Juan Ramon Reyes" };
 const $ = (selector) => document.querySelector(selector);
 const money = (value) => value == null ? "Consultar" : new Intl.NumberFormat("es-AR", { style: "currency", currency: "ARS", maximumFractionDigits: 0 }).format(value);
 
-const embeddedMenu = {"brand":{"name":"Burger Lab","tagline":"Burgers & lomos - experimental recipes","phone":"2657-560516","instagram":"burger_lab"},"currency":"ARS","categories":[{"name":"Burgers","items":[{"id":"fusion-alpha","name":"Fusion Alpha","description":"Triple medallón smash (70 gr), triple queso cheddar, cebolla caramelizada, tomate y salsa quántica.","price":18000,"image":"assets/fusion-alpha.png"},{"id":"fusion-x","name":"Fusion X","description":"Doble medallón smash (90 gr), doble cheddar, cebolla caramelizada, morrón asado, salsa Lab y pan de papa.","price":16000,"image":"assets/fusion-x.png"},{"id":"doble-helice","name":"Doble Hélice","description":"Doble medallón smash (80 gr), doble queso cheddar, cebolla crispy, doble bacon, huevo frito y salsa quántica.","price":16000,"image":"assets/doble-helice.png"},{"id":"lab-special","name":"Lab Special","description":"Un medallón smash (120 gr), queso cheddar, cebolla caramelizada, bacon y salsa Lab Secret (mayonesa, mostaza y ketchup).","price":15000,"image":"assets/lab-special.png"},{"id":"cheese-lab","name":"Cheese Lab","description":"Medallón smash (100 gr), doble cheddar, cebolla caramelizada, mayonesa y pan de papa.","price":10000,"image":"assets/cheese-lab.png"},{"id":"golden-burger","name":"Golden Burger","description":"Doble medallón smash (80 gr) envuelto en cheddar, cebolla caramelizada y salsa Lab Secret.","price":17000,"image":"assets/golden-burger.png"},{"id":"burger-classic","name":"Burger Classic","description":"Medallón smash (100 gr), lechuga, tomate, huevo, jamón, queso tybo y mayonesa.","price":13000,"image":"assets/burger-classic.png"}],"includes":"Todas las burgers llevan fritas."},{"name":"Lomos","items":[{"id":"lomo-quantum","name":"Lomo Quantum","description":"Lomo, queso cheddar, jamón, huevo, morrones asados y salsa quántica.","price":17000,"image":"assets/lomo-quantum.png"},{"id":"lomo-neon","name":"Lomo Neon","description":"Lomo, queso cheddar, lechuga, huevo, bacon y cebolla caramelizada.","price":17000,"image":"assets/lomo-neon.png"},{"id":"lomo-classic","name":"Lomo Classic","description":"Lomo, lechuga, tomate, huevo, jamón, queso tybo y mayonesa.","price":15000,"image":"assets/lomo-classic.png"}],"includes":"Todos los lomos llevan papa."},{"name":"Combos","items":[{"id":"combo-gran-duo","name":"Combo Gran Dúo","description":"2 burgers Doble Hélice con papas.","price":30000,"image":"assets/combo-gran-duo.png"},{"id":"combo-colision","name":"Combo Colisión","description":"2 lomos Classic con papas.","price":28000,"image":"assets/combo-colision.png"},{"id":"combo-doble-test","name":"Combo Doble Test","description":"2 Burger Classic con papas.","price":24000,"image":"assets/combo-doble-test.png"}],"includes":"Todos los combos llevan fritas."},{"name":"Papas","items":[{"id":"papas-classic","name":"Papas Classic","description":"Caja de papas.","price":12000,"image":"assets/papas-classic.png"},{"id":"papas-fusion","name":"Papas Fusion","description":"Caja de papas con cheddar.","price":13000,"image":"assets/papas-fusion.png"}]},{"name":"Salsas","items":[{"id":"salsa-lab-secret","name":"Salsa Lab Secret","description":"Mayonesa, mostaza y ketchup.","price":null,"image":"assets/salsa-lab-secret.png"},{"id":"salsa-blue","name":"Salsa Blue","description":"Queso crema, queso azul (roquefort), pimienta negra, nuez moscada y leche.","price":null,"image":"assets/salsa-blue.png"},{"id":"salsa-quantica","name":"Salsa Quántica","description":"Mayonesa, apio y ajo.","price":null,"image":"assets/salsa-quantica.png"}]}],"addOns":[{"name":"Cheddar","price":1000,"appliesTo":["burgers","lomos"]},{"name":"Medallón de carne","price":3000,"appliesTo":["burgers"]},{"name":"Carne","price":4000,"appliesTo":["lomos"]},{"name":"Huevo frito","price":500,"appliesTo":["burgers","lomos"]}]};
+const embeddedMenu = {"brand":{"name":"Burger Lab","tagline":"Burgers & lomos - experimental recipes","phone":"2657-560516","instagram":"burger_lab"},"currency":"ARS","categories":[{"name":"Burgers","items":[{"id":"fusion-alpha","name":"Fusion Alpha","description":"Triple medallón smash (70 gr), triple queso cheddar, cebolla caramelizada, tomate y salsa quántica.","price":18000,"image":"assets/fusion-alpha.png"},{"id":"fusion-x","name":"Fusion X","description":"Doble medallón smash (90 gr), doble cheddar, cebolla caramelizada, morrón asado, salsa Lab y pan de papa.","price":16000,"image":"assets/fusion-x.png"},{"id":"doble-helice","name":"Doble Hélice","description":"Doble medallón smash (80 gr), doble queso cheddar, cebolla caramelizada, doble bacon, huevo frito y salsa quántica.","price":16000,"image":"assets/doble-helice.png"},{"id":"lab-special","name":"Lab Special","description":"Un medallón smash (120 gr), queso cheddar, cebolla caramelizada, bacon y salsa Lab Secret (mayonesa, mostaza y ketchup).","price":15000,"image":"assets/lab-special.png"},{"id":"cheese-lab","name":"Cheese Lab","description":"Medallón smash (100 gr), doble cheddar, cebolla caramelizada, mayonesa y pan de papa.","price":10000,"image":"assets/cheese-lab.png"},{"id":"golden-burger","name":"Golden Burger","description":"Doble medallón smash (80 gr) envuelto en cheddar, cebolla caramelizada y salsa Lab Secret.","price":17000,"image":"assets/golden-burger.png"},{"id":"burger-classic","name":"Burger Classic","description":"Medallón smash (100 gr), lechuga, tomate, huevo, jamón, queso tybo y mayonesa.","price":13000,"image":"assets/burger-classic.png"}],"includes":"Todas las burgers llevan fritas."},{"name":"Lomos","items":[{"id":"lomo-quantum","name":"Lomo Quantum","description":"Lomo, queso cheddar, jamón, huevo, morrones asados y salsa quántica.","price":17000,"image":"assets/lomo-quantum.png"},{"id":"lomo-neon","name":"Lomo Neon","description":"Lomo, queso cheddar, lechuga, huevo, bacon y cebolla caramelizada.","price":17000,"image":"assets/lomo-neon.png"},{"id":"lomo-classic","name":"Lomo Classic","description":"Lomo, lechuga, tomate, huevo, jamón, queso tybo y mayonesa.","price":15000,"image":"assets/lomo-classic.png"}],"includes":"Todos los lomos llevan papa."},{"name":"Combos","items":[{"id":"combo-gran-duo","name":"Combo Gran Dúo","description":"2 burgers Doble Hélice con papas.","price":30000,"image":"assets/combo-gran-duo.png"},{"id":"combo-colision","name":"Combo Colisión","description":"2 lomos Classic con papas.","price":28000,"image":"assets/combo-colision.png"},{"id":"combo-doble-test","name":"Combo Doble Test","description":"2 Burger Classic con papas.","price":24000,"image":"assets/combo-doble-test.png"}],"includes":"Todos los combos llevan fritas."},{"name":"Papas","items":[{"id":"papas-classic","name":"Papas Classic","description":"Caja de papas.","price":12000,"image":"assets/papas-classic.png"},{"id":"papas-fusion","name":"Papas Fusion","description":"Caja de papas con cheddar.","price":13000,"image":"assets/papas-fusion.png"}]},{"name":"Salsas","items":[{"id":"salsa-lab-secret","name":"Salsa Lab Secret","description":"Mayonesa, mostaza y ketchup.","price":null,"image":"assets/salsa-lab-secret.png"},{"id":"salsa-blue","name":"Salsa Blue","description":"Queso crema, queso azul (roquefort), pimienta negra, nuez moscada y leche.","price":null,"image":"assets/salsa-blue.png"},{"id":"salsa-quantica","name":"Salsa Quántica","description":"Mayonesa, apio y ajo.","price":null,"image":"assets/salsa-quantica.png"}]}],"addOns":[{"name":"Cheddar","price":1000,"appliesTo":["burgers","lomos"]},{"name":"Medallón de carne","price":3000,"appliesTo":["burgers"]},{"name":"Carne","price":4000,"appliesTo":["lomos"]},{"name":"Huevo frito","price":500,"appliesTo":["burgers","lomos"]}]};
 
 embeddedMenu.categories.find((category) => category.name === "Burgers").items.find((item) => item.id === "fusion-alpha").price = 18000;
 embeddedMenu.categories.forEach((category) => category.items.forEach((item) => { if (item.price != null) item.price += 1000; }));
@@ -11,53 +11,37 @@ const updatedPrices = { "fusion-alpha": 18750, "fusion-x": 16620, "doble-helice"
 embeddedMenu.categories.forEach((category) => { category.items = category.items.filter((item) => item.id !== "papas-fusion"); category.items.forEach((item) => { if (updatedPrices[item.id] !== undefined) item.price = updatedPrices[item.id]; }); });
 embeddedMenu.categories.splice(-1, 0, { name: "Opcionales", items: [{ id: "pan-de-salvado", name: "Pan de Salvado", description: "Opcional", price: null, image: "assets/pan-de-salvado.png" }] });
 
-function animateSanta() {
-  const santa = document.querySelector("#santa-flight");
-  const image = santa?.querySelector("img");
-  if (!santa || !image) return;
-  santa.style.display = "block";
-  santa.style.left = "0";
-  santa.style.right = "auto";
-  santa.style.top = "110px";
-  santa.style.position = "fixed";
-  santa.style.zIndex = "60";
-  santa.style.animation = "none";
-  image.style.display = "block";
-  image.style.width = "31vw";
-  image.style.minWidth = "190px";
-  image.style.maxWidth = "420px";
-  image.style.height = "auto";
-  const startedAt = performance.now();
-  const duration = 11000;
-  const move = (now) => {
-    const progress = Math.min((now - startedAt) / duration, 1);
-    const x = -30 + (progress * 150);
-    const tilt = Math.sin(progress * Math.PI * 4) * 2;
-    santa.style.transform = `translateX(${x}vw) rotate(${tilt}deg)`;
-    if (progress < 1) requestAnimationFrame(move);
-  };
-  requestAnimationFrame(move);
-}
+function initNewYearCountdown() {
+  const countdown = document.querySelector("#new-year-countdown");
+  const message = document.querySelector("#new-year-message");
+  if (!countdown || !message) return;
 
-function createSnow() {
-  const snow = document.querySelector("#christmas-snow");
-  if (!snow) return;
-  const flakes = Array.from({ length: 42 }, (_, index) => {
-    const flake = document.createElement("span");
-    flake.className = "snowflake";
-    flake.textContent = index % 3 === 0 ? "❄" : "•";
-    flake.style.left = `${Math.random() * 100}%`;
-    flake.style.top = `${-30 - Math.random() * 120}px`;
-    flake.style.animationName = "fall";
-    flake.style.animationTimingFunction = "linear";
-    flake.style.animationIterationCount = "infinite";
-    flake.style.animationDuration = `${7 + Math.random() * 9}s`;
-    flake.style.animationDelay = `${Math.random() * -14}s`;
-    flake.style.opacity = `${0.45 + Math.random() * 0.55}`;
-    flake.style.fontSize = `${10 + Math.random() * 12}px`;
-    return flake;
-  });
-  snow.replaceChildren(...flakes);
+  const target = new Date(2027, 0, 1, 0, 0, 0).getTime();
+  const update = () => {
+    const remaining = target - Date.now();
+    if (remaining <= 0) {
+      countdown.hidden = true;
+      message.textContent = "¡Feliz Año Nuevo 2027! Que este año venga lleno de buenos momentos y grandes burgers.";
+      message.classList.add("celebration-message");
+      return false;
+    }
+
+    const days = Math.floor(remaining / 86400000);
+    const hours = Math.floor((remaining % 86400000) / 3600000);
+    const minutes = Math.floor((remaining % 3600000) / 60000);
+    const seconds = Math.floor((remaining % 60000) / 1000);
+    countdown.querySelector("[data-days]").textContent = String(days).padStart(2, "0");
+    countdown.querySelector("[data-hours]").textContent = String(hours).padStart(2, "0");
+    countdown.querySelector("[data-minutes]").textContent = String(minutes).padStart(2, "0");
+    countdown.querySelector("[data-seconds]").textContent = String(seconds).padStart(2, "0");
+    return true;
+  };
+
+  if (update()) {
+    const timer = window.setInterval(() => {
+      if (!update()) window.clearInterval(timer);
+    }, 1000);
+  }
 }
 
 async function loadMenu() {
@@ -139,7 +123,6 @@ function bindEvents() {
   $("#copy-alias").addEventListener("click", async () => { try { await navigator.clipboard.writeText(paymentDetails.alias); $("#copy-alias").textContent = "Copiado"; setTimeout(() => { $("#copy-alias").textContent = "Copiar"; }, 1400); } catch { window.prompt("Copiá este alias:", paymentDetails.alias); } });
 }
 
-createSnow();
-animateSanta();
+initNewYearCountdown();
 init().catch((error) => { console.error(error); $("#menu-grid").innerHTML = "<p>No pudimos cargar el menú. Revisá que la página se esté abriendo desde un servidor local.</p>"; });
 

@@ -41,7 +41,7 @@ function initNewYearCountdown() {
 async function loadMenu() {
   if (window.location.protocol === "file:") return embeddedMenu;
   try {
-    const response = await fetch("menu-data.json?v=20261230-2", { cache: "no-store" });
+    const response = await fetch("menu-data.json?v=20261231-3", { cache: "no-store" });
     if (!response.ok) throw new Error("No se pudo cargar menu-data.json");
     return await response.json();
   } catch (error) {
@@ -51,6 +51,12 @@ async function loadMenu() {
 
 async function init() {
   state.data = await loadMenu();
+  // Retirar del carrito local cualquier producto que ya no exista en la carta.
+  const availableIds = new Set(allProducts().map((item) => item.id));
+  Object.keys(state.cart).forEach((id) => {
+    if (!availableIds.has(id)) delete state.cart[id];
+  });
+  saveCart();
   renderCategories();
   renderProducts();
   renderCart();

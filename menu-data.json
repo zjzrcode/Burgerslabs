@@ -12,7 +12,7 @@
       "items": [
         { "id": "fusion-alpha", "name": "Fusion Alpha", "description": "Triple medallón smash (70 gr), triple queso cheddar, cebolla caramelizada, tomate y salsa quántica.", "price": 18750, "image": "assets/fusion-alpha.png" },
         { "id": "fusion-x", "name": "Fusion X", "description": "Doble medallón smash (90 gr), doble cheddar, cebolla caramelizada, morrón asado, salsa Lab y pan de papa.", "price": 16620, "image": "assets/fusion-x.png" },
-        { "id": "doble-helice", "name": "Doble Hélice", "description": "Doble medallón smash (80 gr), doble queso cheddar, cebolla crispy, doble bacon, huevo frito y salsa quántica.", "price": 16620, "image": "assets/doble-helice.png" },
+        { "id": "doble-helice", "name": "Doble Hélice", "description": "Doble medallón smash (80 gr), doble queso cheddar, cebolla caramelizada, doble bacon, huevo frito y salsa quántica.", "price": 16620, "image": "assets/doble-helice.png" },
         { "id": "lab-special", "name": "Lab Special", "description": "Un medallón smash (120 gr), queso cheddar, cebolla caramelizada, bacon y salsa Lab Secret (mayonesa, mostaza y ketchup).", "price": 15780, "image": "assets/lab-special.png" },
         { "id": "cheese-lab", "name": "Cheese Lab", "description": "Medallón smash (100 gr), doble cheddar, cebolla caramelizada, mayonesa y pan de papa.", "price": 10340, "image": "assets/cheese-lab.png" },
         { "id": "golden-burger", "name": "Golden Burger", "description": "Doble medallón smash (80 gr) envuelto en cheddar, cebolla caramelizada y salsa Lab Secret.", "price": 17890, "image": "assets/golden-burger.png" },
@@ -66,4 +66,3 @@
     { "name": "Huevo frito", "price": 500, "appliesTo": ["burgers", "lomos"] }
   ]
 }
-
